@@ -1,10 +1,13 @@
-# Secrets — never commit
+# Secrets
 .env
+.env.local
+backend/.env
+frontend/.env
+frontend/.env.local
 
 # Python
 backend/venv/
-backend/__pycache__/
-backend/**/__pycache__/
+**/__pycache__/
 *.pyc
 *.pyo
 
@@ -12,5 +15,16 @@ backend/**/__pycache__/
 frontend/node_modules/
 frontend/.next/
 
-# Docker
+# ML large files
+backend/ml/model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Logs
 *.log
+
+# OS
+.DS_Store
+Thumbs.db
