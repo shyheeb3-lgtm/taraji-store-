@@ -1,0 +1,7 @@
+{
+  "autoVenv.enabled": true,
+  "autoVenv.venvPath": ".",
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.typeCheckingMode": "basic"
+}

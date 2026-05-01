@@ -1,0 +1,58 @@
+[
+  {
+    "comment": "Rahim Cheikh راني تاكل عليك 😁",
+    "answer_ar": "😂😂 مرحبا بيك ديما 💛",
+    "answer_fr": "😂😂 Bienvenue toujours 💛",
+    "sentiment": "positive",
+    "classification": "fun"
+  },
+  {
+    "comment": "الترجي الرياضي التونسي دولة بالفعل",
+    "answer_ar": "أكيد 💛❤️ ديما فخرنا 👑",
+    "answer_fr": "Bien sûr 💛❤️ toujours notre fierté 👑",
+    "sentiment": "positive",
+    "classification": "support"
+  },
+  {
+    "comment": "احلي مكشخين",
+    "answer_ar": "أنت الأحلى 💛❤️",
+    "answer_fr": "C’est vous les meilleurs 💛❤️",
+    "sentiment": "positive",
+    "classification": "compliment"
+  },
+  {
+    "comment": "تبعثو ليفريزون",
+    "answer_ar": "نعم 💛 نوصلو لجميع الولايات 🚚",
+    "answer_fr": "Oui 💛 livraison partout en Tunisie 🚚",
+    "sentiment": "neutral",
+    "classification": "question"
+  },
+  {
+    "comment": "أنا نتمنى من الترجي ستور تعملولنا مريول إنرامو 14",
+    "answer_ar": "فكرة باهية برشا 💛 تو نوصلوها للإدارة 👌",
+    "answer_fr": "Excellente idée 💛 nous allons la transmettre 👌",
+    "sentiment": "positive",
+    "classification": "suggestion"
+  },
+  {
+    "comment": "❤️💛❤️💛❤️💛",
+    "answer_ar": "حب كبير 💛❤️",
+    "answer_fr": "Beaucoup d’amour 💛❤️",
+    "sentiment": "positive",
+    "classification": "reaction"
+  },
+  {
+    "comment": "ربي معانا وربي يجيب القسم",
+    "answer_ar": "إن شاء الله 💛🙏",
+    "answer_fr": "Inchallah 💛🙏",
+    "sentiment": "positive",
+    "classification": "prayer"
+  },
+  {
+    "comment": "منورين بوجدکم فرحنين ماشاء الله",
+    "answer_ar": "الله ينورك 💛 مرحبا بيك ديما",
+    "answer_fr": "Merci 💛 toujours bienvenue",
+    "sentiment": "positive",
+    "classification": "compliment"
+  }
+]
